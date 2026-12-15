@@ -19,9 +19,10 @@ Base = declarative_base()
 
 
 def create_database_tables():
-    # Import models so SQLAlchemy can register their tables
     from app.models.customer import Customer
     from app.models.conversation_model import Conversation
     from app.models.message_model import Message
+    from app.models.ticket_model import Ticket
+    from app.models.knowledge_document import KnowledgeDocument
 
     Base.metadata.create_all(bind=engine)
